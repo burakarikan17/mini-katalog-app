@@ -93,7 +93,7 @@ mini_katalog/
 
 ```bash
 git clone https://github.com/burakarikan17/mini-katalog-app.git
-cd mini-katalog
+cd mini-katalog-app
 ```
 
 2. **Bağımlılıkları yükleyin:**
