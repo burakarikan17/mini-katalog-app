@@ -143,6 +143,6 @@ Bu proje şu konuları öğretmek için tasarlanmıştır:
 
 ## 👨‍💻 Geliştirici
 
-**Burak**
+**Burak Arıkan**
 
 - GitHub: [@burakarikan17](https://github.com/burakarikan17)
